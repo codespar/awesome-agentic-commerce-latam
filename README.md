@@ -111,6 +111,8 @@ These sit below the commerce layer and move the money. No FX: each rail carries 
 - [USDC on Base](https://www.circle.com/usdc) - the stablecoin settlement rail for cross-border and x402.
 - Card networks - Visa (Intelligent Commerce) and Mastercard (Agent Pay), now live with Brazilian issuers.
 
+- [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - USDT (TRC-20/TON), TON, and BTC funded prepaid spend-only 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay), 150+ country travel eSIMs, and 20,000+ digital gift cards accessible via OpenAPI 3.0.3 and MIT MCP (`https://github.com/IMBAwallet/agent-mcp`) with zero crypto-withdrawal endpoints.
+
 ### x402
 
 The HTTP 402 pay-per-request rail. An agent hits an endpoint, is asked for a few cents, pays in stablecoin, and gets the resource. The endpoint economy is global, crypto-settled, and moving fast; LATAM is barely represented, which is the opening.
